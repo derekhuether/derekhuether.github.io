@@ -4,7 +4,6 @@
   --muted: #707074;
   --line: #dedee1;
   --accent: #ff5a1f;
-  --accent-alt: #d51b79;
   --soft: #f4f4f5;
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --serif: var(--sans);
@@ -23,11 +22,11 @@ a { color: inherit; }
 .mark { display: grid; place-items: center; width: 31px; height: 31px; color: var(--paper); background: var(--ink); font: 11px var(--mono); letter-spacing: -.09em; }
 nav { display: flex; align-items: center; gap: 36px; font-size: 12px; }
 nav a, .footer-links a { text-decoration: none; }
-nav a:hover, .footer-links a:hover, .text-link:hover { color: var(--accent-alt); }
+nav a:hover, .footer-links a:hover, .text-link:hover { color: var(--accent); }
 .nav-link { font-weight: 600; }
 .hero { display: grid; grid-template-columns: 1.02fr .98fr; column-gap: 9%; position: relative; padding-top: 82px; padding-bottom: 82px; }
 .hero-copy { padding-top: 28px; }
-.eyebrow { margin: 0; color: var(--accent-alt); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
+.eyebrow { margin: 0; color: var(--accent); font: 10px var(--mono); letter-spacing: .1em; text-transform: uppercase; }
 .dot { display: inline-block; width: 7px; height: 7px; margin: 0 8px 1px 0; border-radius: 50%; background: var(--accent); }
 h1, h2, h3, p { margin-top: 0; }
 h1 { margin: 26px 0 20px; font-size: clamp(58px, 7vw, 90px); line-height: .97; letter-spacing: -.075em; font-weight: 500; }
@@ -38,7 +37,7 @@ h1 em, h2 em { color: var(--accent); font-family: var(--sans); font-style: norma
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 46px; padding: 0 18px; font-size: 12px; font-weight: 600; text-decoration: none; transition: transform .18s ease, background .18s ease; }
 .button:hover { transform: translateY(-2px); }
 .button-dark { color: white; background: var(--ink); }
-.button-dark:hover { background: var(--accent-alt); }
+.button-dark:hover { background: var(--accent); }
 .text-link { font-size: 12px; font-weight: 600; text-decoration: none; }
 .text-link span { margin-left: 4px; }
 .hero-art { align-self: center; position: relative; aspect-ratio: 1.12; min-height: 385px; overflow: hidden; color: var(--paper); background: var(--ink); }
@@ -54,10 +53,10 @@ h1 em, h2 em { color: var(--accent); font-family: var(--sans); font-style: norma
 .node { position: absolute; z-index: 2; display: flex; align-items: center; gap: 6px; padding: 8px 10px; color: var(--ink); background: #fff; font: 8px var(--mono); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); }
 .node b { font: 600 10px var(--sans); }
 .node-strategy { top: 22%; left: 39%; border-left: 3px solid var(--accent); }
-.node-planning { top: 45%; right: 6%; border-left: 3px solid var(--accent-alt); }
-.node-execution { bottom: 21%; left: 37%; border-left: 3px solid var(--accent-alt); }
+.node-planning { top: 45%; right: 6%; border-left: 3px solid var(--accent); }
+.node-execution { bottom: 21%; left: 37%; border-left: 3px solid var(--accent); }
 .node-evaluation { top: 47%; left: 4%; border-left: 3px solid var(--accent); }
-.spark { position: absolute; color: var(--accent-alt); font-size: 22px; }
+.spark { position: absolute; color: var(--accent); font-size: 22px; }
 .spark-one { top: 24%; right: 23%; }
 .spark-two { bottom: 24%; left: 24%; font-size: 15px; }
 .hero-index { grid-column: 1 / -1; display: flex; align-items: center; gap: 16px; margin-top: 68px; color: var(--muted); font: 9px var(--mono); letter-spacing: .08em; }
@@ -70,7 +69,7 @@ h2 { margin-bottom: 0; font-size: clamp(40px, 5vw, 58px); line-height: 1.04; let
 .focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid #d4d4d7; border-bottom: 1px solid #d4d4d7; }
 .focus-card { min-height: 220px; position: relative; padding: 25px 28px 30px 0; }
 .focus-card + .focus-card { padding-left: 28px; border-left: 1px solid #d4d4d7; }
-.card-number { color: var(--accent-alt); font: 10px var(--mono); }
+.card-number { color: var(--accent); font: 10px var(--mono); }
 .focus-card h3 { max-width: 240px; margin: 30px 0 10px; font-size: 18px; line-height: 1.2; letter-spacing: -.035em; }
 .focus-card p { max-width: 280px; margin-bottom: 0; color: #5c5c61; font-size: 12px; line-height: 1.65; }
 .card-symbol { position: absolute; top: 23px; right: 25px; color: var(--accent); font-size: 19px; }
@@ -83,21 +82,21 @@ h2 { margin-bottom: 0; font-size: clamp(40px, 5vw, 58px); line-height: 1.04; let
 .writing-intro .text-link { display: inline-block; margin-top: 5px; }
 .writing-list { border-top: 1px solid var(--line); }
 .writing-item { display: grid; grid-template-columns: 1fr auto; position: relative; gap: 12px; padding: 22px 28px 22px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
-.writing-meta { grid-column: 1 / -1; display: flex; gap: 12px; color: var(--accent-alt); font: 9px var(--mono); letter-spacing: .06em; }
+.writing-meta { grid-column: 1 / -1; display: flex; gap: 12px; color: var(--accent); font: 9px var(--mono); letter-spacing: .06em; }
 .writing-meta span { color: var(--muted); }
 .writing-title { max-width: 500px; font: 600 19px/1.35 var(--sans); letter-spacing: -.035em; transition: color .18s ease; }
 .writing-arrow { align-self: center; color: var(--accent); font-size: 17px; transition: transform .18s ease; }
-.writing-item:hover .writing-title { color: var(--accent-alt); }
+.writing-item:hover .writing-title { color: var(--accent); }
 .writing-item:hover .writing-arrow { transform: translate(3px, -3px); }
 .closing-section { overflow: hidden; color: var(--paper); background: var(--ink); }
 .closing-inner { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 70px; padding-top: 70px; padding-bottom: 72px; }
 .closing-inner .eyebrow { grid-column: 1 / -1; margin-bottom: 26px; color: #ff8a5f; }
 .closing-copy { max-width: 730px; margin-bottom: 0; font: 600 clamp(24px, 3.2vw, 38px)/1.28 var(--sans); letter-spacing: -.04em; }
-.closing-copy a { color: #ff75b8; text-decoration-color: rgba(255, 117, 184, .65); text-underline-offset: 4px; }
+.closing-copy a { color: var(--accent); text-decoration-color: rgba(255, 90, 31, .65); text-underline-offset: 4px; }
 .button-light { color: var(--ink); background: var(--paper); white-space: nowrap; }
 .button-light:hover { background: #e9e9ec; }
 .closing-stamp { position: absolute; right: 4px; top: 33px; color: rgba(255, 255, 255, .1); font: 700 76px var(--sans); letter-spacing: -.1em; }
-.closing-stamp span { color: var(--accent-alt); }
+.closing-stamp span { color: var(--accent); }
 .site-footer { display: grid; grid-template-columns: 1fr 1fr auto auto; align-items: center; gap: 27px; min-height: 95px; }
 .site-footer > p { margin: 0; color: var(--muted); font-size: 10px; }
 .footer-links { display: flex; gap: 18px; font-size: 10px; font-weight: 600; }
